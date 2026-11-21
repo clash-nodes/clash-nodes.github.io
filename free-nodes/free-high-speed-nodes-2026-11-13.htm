@@ -375,41 +375,6 @@ Clash支持Windows、macOS和Linux操作系统。</p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 的 PAC 模式适合哪些场景？</h5></div>
-    <div class="panel-body">
-        PAC 模式通过规则动态决定流量是否走代理。适合访问国内外混合网站环境，无需手动切换节点，自动分流提高网络访问效率和连接稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 可以替换 Clash 的 YAML 配置吗？</h5></div>
-    <div class="panel-body">
-        可以。Sing-box 原生支持解析 Clash YAML 配置，并自动转换为自身 JSON 结构。节点和规则基本兼容，但部分脚本和自定义插件可能需要手动调整。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Shadowrocket 在使用订阅时要注意什么？</h5></div>
-    <div class="panel-body">
-        在 Shadowrocket 中添加订阅时，应确保链接以 https 开头且格式正确。此外，若节点更新失败，可尝试关闭缓存或重新获取订阅链接，以保证配置文件同步最新节点数据。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan 的伪装域名为何重要？</h5></div>
-    <div class="panel-body">
-        伪装域名必须是真实可访问的网站，且证书有效。它用于伪装流量，使 Trojan 的数据在外观上完全像正常 HTTPS 请求，从而有效降低被封锁和 DPI 检测的风险。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS 的 XTLS 模式如何提升性能？</h5></div>
-    <div class="panel-body">
-        VLESS + XTLS 模式可以在加密传输中减少 TLS 握手和数据复制过程，从而显著降低延迟并减少 CPU 占用。这种优化特别适合高带宽或高并发的场景。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>PassWall2 如何通过策略组优化科学上网？</h5></div>
-    <div class="panel-body">
-        PassWall2 结合策略组和节点延迟检测功能，可自动选择最佳节点处理网页、视频和游戏流量。无需手动干预，保证访问速度和网络稳定性，提高整体体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 是否支持订阅自动更新？</h5></div>
-    <div class="panel-body">
-        是的，WinXray 支持定时订阅更新。用户可在设置中开启自动更新周期（如每天或每小时），程序会自动下载新节点并替换旧配置，确保使用最新的线路资源。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Trojan 协议的安全性如何？</h5></div>
     <div class="panel-body">
         Trojan 使用与 HTTPS 类似的 TLS 加密通道，使其数据流难以与普通网页访问区分。它兼具隐蔽性与安全性，几乎无法被防火墙检测。Trojan 协议的主要优势在于稳定、安全、兼容性强，因此广受高级用户青睐。<hr />    </div>
@@ -422,7 +387,42 @@ Clash支持Windows、macOS和Linux操作系统。</p>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Surfboard 如何在 iPhone 上使用？</h5></div>
     <div class="panel-body">
-        从 App Store 下载 Surfboard 后，导入 Clash 订阅链接即可使用。Surfboard 提供直观的节点切换和规则管理界面，可查看实时延迟与流量数据，非常适合希望简单上手的 iOS 用户。    </div>
+        从 App Store 下载 Surfboard 后，导入 Clash 订阅链接即可使用。Surfboard 提供直观的节点切换和规则管理界面，可查看实时延迟与流量数据，非常适合希望简单上手的 iOS 用户。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 可以替换 Clash 的 YAML 配置吗？</h5></div>
+    <div class="panel-body">
+        可以。Sing-box 原生支持解析 Clash YAML 配置，并自动转换为自身 JSON 结构。节点和规则基本兼容，但部分脚本和自定义插件可能需要手动调整。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>PassWall2 如何通过策略组优化科学上网？</h5></div>
+    <div class="panel-body">
+        PassWall2 结合策略组和节点延迟检测功能，可自动选择最佳节点处理网页、视频和游戏流量。无需手动干预，保证访问速度和网络稳定性，提高整体体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Shadowrocket 在使用订阅时要注意什么？</h5></div>
+    <div class="panel-body">
+        在 Shadowrocket 中添加订阅时，应确保链接以 https 开头且格式正确。此外，若节点更新失败，可尝试关闭缓存或重新获取订阅链接，以保证配置文件同步最新节点数据。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 是否支持订阅自动更新？</h5></div>
+    <div class="panel-body">
+        是的，WinXray 支持定时订阅更新。用户可在设置中开启自动更新周期（如每天或每小时），程序会自动下载新节点并替换旧配置，确保使用最新的线路资源。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 的 PAC 模式适合哪些场景？</h5></div>
+    <div class="panel-body">
+        PAC 模式通过规则动态决定流量是否走代理。适合访问国内外混合网站环境，无需手动切换节点，自动分流提高网络访问效率和连接稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS 的 XTLS 模式如何提升性能？</h5></div>
+    <div class="panel-body">
+        VLESS + XTLS 模式可以在加密传输中减少 TLS 握手和数据复制过程，从而显著降低延迟并减少 CPU 占用。这种优化特别适合高带宽或高并发的场景。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Trojan 的伪装域名为何重要？</h5></div>
+    <div class="panel-body">
+        伪装域名必须是真实可访问的网站，且证书有效。它用于伪装流量，使 Trojan 的数据在外观上完全像正常 HTTPS 请求，从而有效降低被封锁和 DPI 检测的风险。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -472,16 +472,16 @@ Clash支持Windows、macOS和Linux操作系统。</p>
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-11-11.htm" title="11月11日|SSR节点/Trojan节点/Shadowrocket节点/Singbox节点/Clash节点/V2ray节点每天更新22.5M/S免费节点订阅链接，Clash便宜机场订阅">11月11日|SSR节点/Trojan节点/Shadowrocket节点/Singbox节点/Clash节点/V2ray节点每天更新22.5M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-23.htm" title="10月23日|Trojan节点/SSR节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点每天更新21.9M/S免费节点订阅链接，Clash便宜机场订阅">10月23日|Trojan节点/SSR节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点每天更新21.9M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-7.htm" title="11月7日|SSR节点/V2ray节点/Clash节点/Shadowrocket节点/Singbox节点/Trojan节点每天更新21M/S免费节点订阅链接，Clash便宜机场订阅">11月7日|SSR节点/V2ray节点/Clash节点/Shadowrocket节点/Singbox节点/Trojan节点每天更新21M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-9.htm" title="11月9日|V2ray节点/Shadowrocket节点/Trojan节点/Clash节点/SSR节点/Singbox节点每天更新20.4M/S免费节点订阅链接，Clash便宜机场订阅">11月9日|V2ray节点/Shadowrocket节点/Trojan节点/Clash节点/SSR节点/Singbox节点每天更新20.4M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-14-free-clash.htm" title="10月14日|V2ray节点/SSR节点/Trojan节点/Clash节点/Shadowrocket节点/Singbox节点每天更新22.5M/S免费节点订阅链接，Clash便宜机场订阅">10月14日|V2ray节点/SSR节点/Trojan节点/Clash节点/Shadowrocket节点/Singbox节点每天更新22.5M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-26-free-v2ray.htm" title="10月26日|SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/V2ray节点每天更新22.9M/S免费节点订阅链接，Clash便宜机场订阅">10月26日|SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/V2ray节点每天更新22.9M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-27.htm" title="10月27日|Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/Trojan节点/SSR节点每天更新20.5M/S免费节点订阅链接，Clash便宜机场订阅">10月27日|Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/Trojan节点/SSR节点每天更新20.5M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-clash-subscribe-2026-10-29.htm" title="10月29日|Shadowrocket节点/Clash节点/Singbox节点/V2ray节点/SSR节点/Trojan节点每天更新19.9M/S免费节点订阅链接，Clash便宜机场订阅">10月29日|Shadowrocket节点/Clash节点/Singbox节点/V2ray节点/SSR节点/Trojan节点每天更新19.9M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-2-free-clash.htm" title="11月2日|Singbox节点/Clash节点/SSR节点/V2ray节点/Trojan节点/Shadowrocket节点每天更新19.9M/S免费节点订阅链接，Clash便宜机场订阅">11月2日|Singbox节点/Clash节点/SSR节点/V2ray节点/Trojan节点/Shadowrocket节点每天更新19.9M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-10-free-ssr-subscribe.htm" title="10月10日|Singbox节点/Shadowrocket节点/V2ray节点/SSR节点/Clash节点/Trojan节点每天更新20.9M/S免费节点订阅链接，Clash便宜机场订阅">10月10日|Singbox节点/Shadowrocket节点/V2ray节点/SSR节点/Clash节点/Trojan节点每天更新20.9M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-17.htm" title="11月17日|Singbox节点/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点每天更新19M/S免费节点订阅链接，Clash便宜机场订阅">11月17日|Singbox节点/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点每天更新19M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-10-13.htm" title="10月13日|V2ray节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点/Trojan节点每天更新23M/S免费节点订阅链接，Clash便宜机场订阅">10月13日|V2ray节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点/Trojan节点每天更新23M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-clash-node.htm" title="11月8日|Singbox节点/Shadowrocket节点/Clash节点/SSR节点/Trojan节点/V2ray节点每天更新21.6M/S免费节点订阅链接，Clash便宜机场订阅">11月8日|Singbox节点/Shadowrocket节点/Clash节点/SSR节点/Trojan节点/V2ray节点每天更新21.6M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-14-free-v2ray.htm" title="11月14日|Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点/SSR节点/Clash节点每天更新19.4M/S免费节点订阅链接，Clash便宜机场订阅">11月14日|Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点/SSR节点/Clash节点每天更新19.4M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-10-11.htm" title="10月11日|Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点/Clash节点每天更新20.3M/S免费节点订阅链接，Clash便宜机场订阅">10月11日|Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点/Clash节点每天更新20.3M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-18-node-share.htm" title="10月18日|Trojan节点/Clash节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点每天更新19.3M/S免费节点订阅链接，Clash便宜机场订阅">10月18日|Trojan节点/Clash节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点每天更新19.3M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-13.htm" title="11月13日|Singbox节点/Shadowrocket节点/Clash节点/Trojan节点/SSR节点/V2ray节点每天更新22.1M/S免费节点订阅链接，Clash便宜机场订阅">11月13日|Singbox节点/Shadowrocket节点/Clash节点/Trojan节点/SSR节点/V2ray节点每天更新22.1M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-10-19.htm" title="10月19日|Trojan节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点/Clash节点每天更新21.7M/S免费节点订阅链接，Clash便宜机场订阅">10月19日|Trojan节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点/Clash节点每天更新21.7M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-4-node-share.htm" title="11月4日|V2ray节点/SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点每天更新18.4M/S免费节点订阅链接，Clash便宜机场订阅">11月4日|V2ray节点/SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点每天更新18.4M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-3.htm" title="11月3日|Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点每天更新21.7M/S免费节点订阅链接，Clash便宜机场订阅">11月3日|Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点每天更新21.7M/S免费节点订阅链接，Clash便宜机场订阅</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -493,7 +493,7 @@ Clash支持Windows、macOS和Linux操作系统。</p>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">14</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
